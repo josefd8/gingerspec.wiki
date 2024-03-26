@@ -42,7 +42,7 @@ Feature: Testing basic functionality of a web page
         Then at least '1' elements exists with 'id:output'
 ```
 
-You can get the instance of the Selenium WebDriver created by the @web tag and use it in your own steps. You can get this instance through the [CommonG class](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/CommonG.html) like this:
+You can get the instance of the Selenium WebDriver created by the @web tag and use it in your own steps. You can get this instance through the [CommonG class](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/CommonG.html) like this:
 
 ```java
 public class CustomStepsDefinition extends BaseGSpec {
@@ -66,7 +66,7 @@ public class CustomStepsDefinition extends BaseGSpec {
 }
 ```
 
-In this case, the @web annotation is at Feature level, but it can also be at Scenario level. Take also a look at the information presented in [Running Selenium tests](https://github.com/veepee-oss/gingerspec/wiki/Running-Selenium-tests)
+In this case, the @web annotation is at Feature level, but it can also be at Scenario level. Take also a look at the information presented in [Running Selenium tests](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests)
 
 
 ## @mobile tag
@@ -88,7 +88,7 @@ Feature: Running tests in mobile devices
 ```
 > You can also get the instance of the WebDriver for your use in your own steps in the same way as when using the @web tag
 
-In this case, the @mobile annotation is at Feature level, but it can also be at Scenario level. Take also a look at the information presented in [Testing mobile applications](https://github.com/veepee-oss/gingerspec/wiki/Testing-mobile-applications)
+In this case, the @mobile annotation is at Feature level, but it can also be at Scenario level. Take also a look at the information presented in [Testing mobile applications](https://github.com/josefd8/gingerspec/wiki/Testing-mobile-applications)
 
 
 ## @sql tag
@@ -127,7 +127,7 @@ Feature: Testing a RestFull API
         Then '${USER_ID}' matches '1'
 ```
 
-You can get the instance of the RequestSpecification created by the @rest tag through the [CommonG class](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/CommonG.html) like this:
+You can get the instance of the RequestSpecification created by the @rest tag through the [CommonG class](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/CommonG.html) like this:
 
 ```java
 public class CustomStepsDefinition extends BaseGSpec {
@@ -169,7 +169,7 @@ Feature: Testing a RestFull API
 
 In the example above, Gingerspec will print all debug messages for that scenario. After the scenario completes, the logging level is switched back to *WARN*. You can use any logging level as a tag: @fatal, @error, @warn, @info, @debug, and @trace
 
-If you want this to work when [creating your own steps](https://github.com/veepee-oss/gingerspec/wiki/Creating-your-own-steps), you will have to use the logger instance from the [CommonG class](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/CommonG.html) like in the following example:
+If you want this to work when [creating your own steps](https://github.com/josefd8/gingerspec/wiki/Creating-your-own-steps), you will have to use the logger instance from the [CommonG class](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/CommonG.html) like in the following example:
 
 ```java
 public class CustomStepsDefinition extends BaseGSpec {
@@ -192,7 +192,7 @@ public class CustomStepsDefinition extends BaseGSpec {
 }
 ```
 
-> Remember you can also use the maven variable -DlogLevel=DEBUG to change the logging level when [running your tests in the console](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests)
+> Remember you can also use the maven variable -DlogLevel=DEBUG to change the logging level when [running your tests in the console](https://github.com/josefd8/gingerspec/wiki/Running-your-tests)
 
 
 ## if statement
@@ -240,7 +240,7 @@ The tag **ignore** can be used before the Feature title to skip the entire featu
 
 You can check the usage of the @ignored tag in the following example:
 
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/ignored.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/ignored.feature)
 
 
 ## @jira tag
@@ -279,7 +279,7 @@ Where:
 > 
 > Within the same organization, many people will work with different Jira configurations, so, make sure to include the statuses that are valid for your specific boards and that make sense for your team's workflow since the ones used as default may not apply for your case
 
-Check some examples [here](https://veepee-oss.github.io/gingerspec/jira-integration.html)
+Check some examples [here](https://josefd8.github.io/gingerspec/jira-integration.html)
 
 ## @slack tag
 > Only available since GingerSpec 2.2.8+
@@ -328,11 +328,11 @@ This will send a message to the channel *#qms-notifications* that will look like
 
 ![Default location of screenshots](resources/slack_message.png)
 
-Check also some examples [here](https://veepee-oss.github.io/gingerspec/slack-integration.html)
+Check also some examples [here](https://josefd8.github.io/gingerspec/slack-integration.html)
 
 ### Advance use case
 
-You can directly make use of the [SlackConnector class](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/utils/SlackConnector.html) in your Java code to make your own reports and further configure the message that is sent to slack. Let's say that you want to send a slack notification when ALL the tests have been executed and that you want to show in this message a brief summary of the number of tests that passed, failed, or were ignored. To accomplish this you can create an [@AfterSuite TestNG annotation](https://testng.org/doc/documentation-main.html#annotations) in your [runner class](https://github.com/veepee-oss/gingerspec/wiki/Structure-of-a-Gingerspec-based-project#b---runner-classes) with the following code:
+You can directly make use of the [SlackConnector class](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/utils/SlackConnector.html) in your Java code to make your own reports and further configure the message that is sent to slack. Let's say that you want to send a slack notification when ALL the tests have been executed and that you want to show in this message a brief summary of the number of tests that passed, failed, or were ignored. To accomplish this you can create an [@AfterSuite TestNG annotation](https://testng.org/doc/documentation-main.html#annotations) in your [runner class](https://github.com/josefd8/gingerspec/wiki/Structure-of-a-Gingerspec-based-project#b---runner-classes) with the following code:
 
 ```java
 public class CucumberRunnerIT extends BaseGTest {
@@ -406,8 +406,8 @@ Don't abuse this feature!
 
 You can check the usage of the @include tag in the following example
 
-* [Example 1](https://github.com/veepee-oss/gingerspec/blob/master/src/test/resources/features/includeTag.feature)
-* [Example 2](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/scenarioIncluded.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/includeTag.feature)
+* [Example 2](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/scenarioIncluded.feature)
 
 ## @runOnEnv tag
 
@@ -437,7 +437,7 @@ Don't abuse this feature!
 
 You can check the usage of the @skipOnEnv and @runOnEnv in the following examples
 
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/runOnEnvTag.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/runOnEnvTag.feature)
 
 
 ## @loop tag
@@ -484,7 +484,7 @@ Don't abuse this feature!
 
 You can check the usage of the @loop tag in the following examples
 
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/loopTag.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/loopTag.feature)
 
 ## @background tag
 
@@ -550,7 +550,7 @@ Don't abuse this feature!
 
 You can check the usage of the @background tag in the following examples
 
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/backgroundTag.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/backgroundTag.feature)
 
 ## @log tag
 
@@ -570,4 +570,4 @@ Example:
 
 You can check the usage of the @log tag in the following examples:
 
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/logTagAspect.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/logTagAspect.feature)

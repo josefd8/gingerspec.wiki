@@ -1,4 +1,4 @@
-> This documentation is valid for Gingerspec 2.2.1-RC2+. If you are using an older version, check the [legacy documentation](https://github.com/veepee-oss/gingerspec/wiki/Running-Selenium-tests-(legacy))
+> This documentation is valid for Gingerspec 2.2.1-RC2+. If you are using an older version, check the [legacy documentation](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests-(legacy))
 
 - [Running the tests](#running-the-tests)
 - [Configuring the driver](#configuring-the-driver)
@@ -11,9 +11,9 @@
 ***
 
 
-Running Selenium tests is no different than running any other kind of test. You can [run then using the console](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests) or you can also [use your IDE to run your tests](https://github.com/veepee-oss/gingerspec/wiki/Setting-up-your-IDE) either as a cucumber java test or as a TestNG test.
+Running Selenium tests is no different than running any other kind of test. You can [run then using the console](https://github.com/josefd8/gingerspec/wiki/Running-your-tests) or you can also [use your IDE to run your tests](https://github.com/josefd8/gingerspec/wiki/Setting-up-your-IDE) either as a cucumber java test or as a TestNG test.
 
-If you add the [web annotation](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#web-tag) to your scenarios (or features), GingerSpec will automatically create an appropriate driver for running the different steps in the scenario. This driver will be automatically closed at the end of the scenario and it can be further configured using VM arguments.
+If you add the [web annotation](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#web-tag) to your scenarios (or features), GingerSpec will automatically create an appropriate driver for running the different steps in the scenario. This driver will be automatically closed at the end of the scenario and it can be further configured using VM arguments.
 
 ```gherkin
 @web
@@ -29,11 +29,11 @@ Feature: Testing basic functionality of a web page
         Then at least '1' elements exists with 'id:output'
 ```
 
-> In case you would like to go deeper into the subject, using the @web annotation indicates GingerSpec to execute a special Cucumber hook located in the [HookGSpec class](https://github.com/veepee-oss/gingerspec/blob/master/src/main/java/com/privalia/qa/specs/HookGSpec.java). This hook is responsible for initializing the driver
+> In case you would like to go deeper into the subject, using the @web annotation indicates GingerSpec to execute a special Cucumber hook located in the [HookGSpec class](https://github.com/josefd8/gingerspec/blob/master/src/main/java/com/privalia/qa/specs/HookGSpec.java). This hook is responsible for initializing the driver
 
 ## Running the tests
 
-You can then, proceed to run your tests in any of the ways described in the [running your tests](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests) section. For example you can choose to directly run all your scenarios with @web annotation like this
+You can then, proceed to run your tests in any of the ways described in the [running your tests](https://github.com/josefd8/gingerspec/wiki/Running-your-tests) section. For example you can choose to directly run all your scenarios with @web annotation like this
 
 ```bash
 mvn verify -Dcucumber.filter.tags="@web"
@@ -46,7 +46,7 @@ mvn verify -Dit.test=com.privalia.myproject.mypackage.CucumberRunnerIT
 ```
 
 
-> If you don't know what a runner class is, better read [Structure of a Gingerspec based project](https://github.com/veepee-oss/gingerspec/wiki/Structure-of-a-Gingerspec-based-project) first
+> If you don't know what a runner class is, better read [Structure of a Gingerspec based project](https://github.com/josefd8/gingerspec/wiki/Structure-of-a-Gingerspec-based-project) first
 
 > In windows, you may need to use quotes ('') when passing variables via maven!
 > ```bash
@@ -109,7 +109,7 @@ mvn verify -Dcucumber.filter.tags="@web" -DSELENIUM_GRID=http://localhost:4444/w
 
 ## Using extra capabilities
 
-When you make use of the [@web](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#web-tag) annotation in your scenarios/features, GingerSpec will try its best to construct a set of capabilities. These capabilities are usually the minimum set necessary to initialize the driver (browserName, platform, and version). You can further configure any of these basic capabilities using the corresponding VM arguments [as mentioned before](https://github.com/veepee-oss/gingerspec/wiki/Running-Selenium-tests#configuring-the-driver) (-DbrowserName, -Dplatform, -Dversion). This is usually, more than enough when you're are running your tests locally or in a selenium grid.
+When you make use of the [@web](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#web-tag) annotation in your scenarios/features, GingerSpec will try its best to construct a set of capabilities. These capabilities are usually the minimum set necessary to initialize the driver (browserName, platform, and version). You can further configure any of these basic capabilities using the corresponding VM arguments [as mentioned before](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests#configuring-the-driver) (-DbrowserName, -Dplatform, -Dversion). This is usually, more than enough when you're are running your tests locally or in a selenium grid.
 
 However, when you're running your tests with a Selenium grid or with a selenium standalone node, you can also pass a set of capabilities as a JSON file
 
@@ -133,7 +133,7 @@ mvn verify -Dcucumber.filter.tags="@web" -DSELENIUM_GRID=http://localhost:4444/w
 
 ## Advance debugging with screenshots
 
-When an scenario that is using the [@web annotation](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#web-tag) fails, GingerSpec automatically takes a screenshot of the web page, alongside the page's html source code. This becomes really handy for detecting the cause of the issue when you are unable to see for yourself the test running in the browser (like when it is running on a remote selenium grid) 
+When an scenario that is using the [@web annotation](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#web-tag) fails, GingerSpec automatically takes a screenshot of the web page, alongside the page's html source code. This becomes really handy for detecting the cause of the issue when you are unable to see for yourself the test running in the browser (like when it is running on a remote selenium grid) 
 
 All screenshots are stored inside the target/executions folder, like this:
 

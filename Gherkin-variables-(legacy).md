@@ -1,5 +1,5 @@
 > ## **Read this first**
-> Starting from version 2.2.0-RC3, GingerSpec will favor the use of only one variable placeholder, and that is the ${}. You can see the main reasons for this change in the following discussion [here](https://github.com/veepee-oss/gingerspec/discussions/61), but, as a recap:
+> Starting from version 2.2.0-RC3, GingerSpec will favor the use of only one variable placeholder, and that is the ${}. You can see the main reasons for this change in the following discussion [here](https://github.com/josefd8/gingerspec/discussions/61), but, as a recap:
 > * Using 4 different variables placeholders (!{}, ${}, @{} and #{}) can bring confusion on when to use one or the other.
 > * [StringSubstitutor](https://commons.apache.org/proper/commons-text/apidocs/org/apache/commons/text/StringSubstitutor.html#StringSubstitutor-org.apache.commons.text.StringSubstitutor-) is a much powerfull library, allows performing the same functions with much less code
 > * Supports default values for variables
@@ -31,6 +31,6 @@ There are 4 types of libraries, all of them are enclosed in '{}' symbols:
 
 You can check the usage of the environment variable in the following examples:
 
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/jsonReplacements.feature)
-* [Example 2](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/readFileToVariable.feature)
-* [Example 3](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/readWebElementTextToVariable.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/jsonReplacements.feature)
+* [Example 2](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/readFileToVariable.feature)
+* [Example 3](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/readWebElementTextToVariable.feature)

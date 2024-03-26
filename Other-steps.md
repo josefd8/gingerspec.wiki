@@ -1,13 +1,13 @@
 ***
 
 check these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/titlesReplacements.feature)
-* [Example 2](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/replacementScenarioOutline.feature)
-* [Example 3](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/readFileToVariable.feature)
-* [Example 4](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/outlineReplacements.feature)
-* [Example 5](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/createJSONFile.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/titlesReplacements.feature)
+* [Example 2](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/replacementScenarioOutline.feature)
+* [Example 3](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/readFileToVariable.feature)
+* [Example 4](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/outlineReplacements.feature)
+* [Example 5](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/createJSONFile.feature)
 
-For a complete list of steps definitions related to other useful functionality, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/UtilsGSpec.html)
+For a complete list of steps definitions related to other useful functionality, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/UtilsGSpec.html)
 
 ***
 

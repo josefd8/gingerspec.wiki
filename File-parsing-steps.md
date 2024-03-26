@@ -2,9 +2,9 @@
 ***
 
 Check these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/fileParserSteps.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/fileParserSteps.feature)
 
-For a complete list of steps definitions related to files manipulation, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/FileParserGSpec.html)
+For a complete list of steps definitions related to files manipulation, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/FileParserGSpec.html)
 
 ***
 

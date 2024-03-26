@@ -191,7 +191,7 @@ You can create as many properties files as you need: *production.properties*, *i
 
 > GingerSpec will first try to look for the variable in the given file. So, if you add -Denv=int, GingerSpec will try to locate the value in /resources/configuration/int.properties, if you use -Denv=uat GingerSpec will try to locate the value in /resources/configuration/uat.properties, etc. If the given variable is not found in the file, GingerSpec will try to locate the variable in the common.properties file (hence, the name common, it stores variables which value is common to all environments).
 
-> -Denv is a VM variable. You can set this variable when you [execute your tests via the CLI](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests) or you can set this as a VM argument when [running tests using your IDE](https://github.com/veepee-oss/gingerspec/wiki/Setting-up-your-IDE#running-tests-with-your-ide).
+> -Denv is a VM variable. You can set this variable when you [execute your tests via the CLI](https://github.com/josefd8/gingerspec/wiki/Running-your-tests) or you can set this as a VM argument when [running tests using your IDE](https://github.com/josefd8/gingerspec/wiki/Setting-up-your-IDE#running-tests-with-your-ide).
 
 > You can also specify any other properties file outside the */resources/configuration* folder, for example ${properties:src/test/resources/document.properties::mykey}
 
@@ -257,7 +257,7 @@ Of course, more complex mathematical expressions can be evaluated
 
 ## Resolving variables in files
 
-You can use variables directly in your json files when you execute a rest request using any of the GingerSpec steps for [testing rest APIs](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-steps#rest-steps). For example, consider the following json file stored in 'schemas/mytestdata.json'
+You can use variables directly in your json files when you execute a rest request using any of the GingerSpec steps for [testing rest APIs](https://github.com/josefd8/gingerspec/wiki/Gherkin-steps#rest-steps). For example, consider the following json file stored in 'schemas/mytestdata.json'
 
 ```json
 {
@@ -290,4 +290,4 @@ GingerSpec will resolve the variables before attaching the body to the POST requ
 }
 ```
 
-> GingerSpec provides an [special function inside the CommonG class](https://javadoc.io/static/com.github.privaliatech/gingerspec/2.2.11/com/privalia/qa/specs/CommonG.html#retrieveData(java.lang.String,java.lang.String)). You can use this function when creating your own steps and all variables present in the text will be first resolved before returning the content as a String object
+> GingerSpec provides an [special function inside the CommonG class](https://javadoc.io/static/com.github.josefd8/gingerspec/2.2.17/com/privalia/qa/specs/CommonG.html#retrieveData(java.lang.String,java.lang.String)). You can use this function when creating your own steps and all variables present in the text will be first resolved before returning the content as a String object

@@ -10,7 +10,7 @@ All steps included in Gingerspec were created with the idea of reusability and f
 
 * Cucumber, when used outside of its intended scope (collaboration at the beginning of the development process), becomes in no more than a simple wrapper between integration tests. Try to consider: are you really expecting your Product owner or business people to continue using your Gherkin tests as documentation? are you expecting them to modify and run the tests?
 
-* For certain types of applications (like human-facing applications such as web pages), the creation of new and more abstract steps with higher functionality makes sense, since what is under test is a **behavior**. In that case, you can create your own steps and just call GingerSpec methods behind the scenes using the [GingerSpec API](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/). But in other applications like REST API testing, where what is under test is a contract and not a behavior, this makes little sense. In these cases, the system is much better described using a very low-level language.
+* For certain types of applications (like human-facing applications such as web pages), the creation of new and more abstract steps with higher functionality makes sense, since what is under test is a **behavior**. In that case, you can create your own steps and just call GingerSpec methods behind the scenes using the [GingerSpec API](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/). But in other applications like REST API testing, where what is under test is a contract and not a behavior, this makes little sense. In these cases, the system is much better described using a very low-level language.
 
 - [Creating your own steps](#creating-your-own-steps)
   * [Creating your own step logic](#creating-your-own-step-logic)
@@ -27,7 +27,7 @@ All steps included in Gingerspec were created with the idea of reusability and f
 
 You can create your own [step definitions](https://cucumber.io/docs/guides/overview/#what-are-step-definitions) in Java code and then link these step definitions to specific Gherkin steps. There is already a [very good tutorial](https://cucumber.io/docs/cucumber/step-definitions/) in the official cucumber documentation about how to do this.
 
-This process can be further simplified if you're using an IDE that has support for Gherkin syntax. If you have installed and [configured Intellij IDEA](https://github.com/veepee-oss/gingerspec/wiki/Setting-up-your-IDE), you can do this directly in the Feature file
+This process can be further simplified if you're using an IDE that has support for Gherkin syntax. If you have installed and [configured Intellij IDEA](https://github.com/josefd8/gingerspec/wiki/Setting-up-your-IDE), you can do this directly in the Feature file
 
 ![creating a gherkin step definition](https://www.jetbrains.com/help/img/idea/2020.3/cucumber-step-def.png)
 
@@ -36,7 +36,7 @@ Check the official documentation of Intellij IDEA [here](https://www.jetbrains.c
 
 ### Selenium example
 
-When you are creating your own steps for UI testing, you can get the instance of the current selenium Driver GingerSpec is using (GingerSpec already contains Selenium, so you **don't need to add the selenium dependency in your POM if you already have the GingerSpec dependency**). If you added the [@web annotation](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#web-tag) in your Gherkin Feature or Scenario, GingerSpec will automatically create a new Selenium driver for you in an internal @Before _**cucumber hook**_, and you can have access to this driver instance via the [getDriver() method in the CommonG class.](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/CommonG.html#getDriver()). Check the following example to see how to do this
+When you are creating your own steps for UI testing, you can get the instance of the current selenium Driver GingerSpec is using (GingerSpec already contains Selenium, so you **don't need to add the selenium dependency in your POM if you already have the GingerSpec dependency**). If you added the [@web annotation](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#web-tag) in your Gherkin Feature or Scenario, GingerSpec will automatically create a new Selenium driver for you in an internal @Before _**cucumber hook**_, and you can have access to this driver instance via the [getDriver() method in the CommonG class.](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/CommonG.html#getDriver()). Check the following example to see how to do this
 
 
 ```java
@@ -61,7 +61,7 @@ public class StepDefinitions extends BaseGSpec {
 
 > If you don't know what a _**cucumber hook**_ is, or you want to create your own, you can check the [official cucumber documentation.](https://cucumber.io/docs/cucumber/api/#hooks)
 
-If you created your project using the instructions provided [here](https://github.com/veepee-oss/gingerspec/wiki/Getting-started), the resulting project will contain pre-made examples of this. You can even mix your own selenium code with the methods contained in GingerSpec. For this, just create a new instance of the [SeleniumGSpec](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/SeleniumGSpec.html) class to have access to all Selenium-related functionality of GingerSpec as shown in the following example:
+If you created your project using the instructions provided [here](https://github.com/josefd8/gingerspec/wiki/Getting-started), the resulting project will contain pre-made examples of this. You can even mix your own selenium code with the methods contained in GingerSpec. For this, just create a new instance of the [SeleniumGSpec](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/SeleniumGSpec.html) class to have access to all Selenium-related functionality of GingerSpec as shown in the following example:
 
 ```java
 import com.privalia.qa.specs.BaseGSpec;
@@ -99,7 +99,7 @@ public class StepDefinitions extends BaseGSpec {
 
 ### Rest API example
 
-GingerSpec also works with [REST-assured](https://rest-assured.io/), so, **you DONT need to add the REST-assured dependency to your POM file in Maven if you already have the GingerSpec dependency**. The [steps for testing rest services](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-steps#rest-steps) that are included with GingerSpec make use of the RequestSpecification object of RestAssured to build each request, so if you want to get the instance of this object to use it in your own steps, you can do something like the following:
+GingerSpec also works with [REST-assured](https://rest-assured.io/), so, **you DONT need to add the REST-assured dependency to your POM file in Maven if you already have the GingerSpec dependency**. The [steps for testing rest services](https://github.com/josefd8/gingerspec/wiki/Gherkin-steps#rest-steps) that are included with GingerSpec make use of the RequestSpecification object of RestAssured to build each request, so if you want to get the instance of this object to use it in your own steps, you can do something like the following:
 
 ```java
 @Given("lotto results return the expected response")
@@ -115,7 +115,7 @@ GingerSpec also works with [REST-assured](https://rest-assured.io/), so, **you D
     }
 ```
 
-> The [@rest hook tag](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#rest-tag) is responsible for creating a new RequestSpecification object when each scenario starts.
+> The [@rest hook tag](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#rest-tag) is responsible for creating a new RequestSpecification object when each scenario starts.
 
 Or you also can just use RestAssured directly like this (you are not gonna mix GingerSpec steps and your steps):
 
@@ -131,7 +131,7 @@ Or you also can just use RestAssured directly like this (you are not gonna mix G
 
 ### Other technologies
 
-GingerSpec has separated classes that contain the step definitions for each technology domain (Selenium, REST, Databases, Kafka, etc). You can get a list of all the step definitions of each one by directly [checking the API](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/package-summary.html). If you want to use any of this functionality, just create a new instance of the corresponding class in the same way as described before for Selenium:
+GingerSpec has separated classes that contain the step definitions for each technology domain (Selenium, REST, Databases, Kafka, etc). You can get a list of all the step definitions of each one by directly [checking the API](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/package-summary.html). If you want to use any of this functionality, just create a new instance of the corresponding class in the same way as described before for Selenium:
 
 ```java
     SeleniumGSpec seleniumGSpec;

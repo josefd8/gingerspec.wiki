@@ -2,9 +2,9 @@
 ***
 
 Check these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/restAssured.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/restAssured.feature)
 
-For a complete list of steps definitions related to testing REST services, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/RestSpec.html)
+For a complete list of steps definitions related to testing REST services, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/RestSpec.html)
 
 ***
 

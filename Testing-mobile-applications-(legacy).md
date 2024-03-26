@@ -27,9 +27,9 @@ With Gingerspec, you have the possibility of testing native mobile application i
 
 # Prerequisites
 
-Mobile applications are executed using a MobileDriver (which is very similar to the WebDriver used in Selenium tests), so, the runner class has a very similar structure to the selenium runner classes. Check out [this](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/java/com/privalia/qa/specs/MobileGIT.java) as an example. Notice that the only real difference is that `dataProvider = "availableMobileBrowsers"` (instead of `availableUniqueBrowsers`). This is for indicating GingerSpec to only consider connected devices that have platform as iOS or Android.
+Mobile applications are executed using a MobileDriver (which is very similar to the WebDriver used in Selenium tests), so, the runner class has a very similar structure to the selenium runner classes. Check out [this](https://github.com/josefd8/gingerspec/blob/master/src/test/java/com/privalia/qa/specs/MobileGIT.java) as an example. Notice that the only real difference is that `dataProvider = "availableMobileBrowsers"` (instead of `availableUniqueBrowsers`). This is for indicating GingerSpec to only consider connected devices that have platform as iOS or Android.
 
-The feature referenced in the runner class should include the `@mobile` annotation at the beginning (in a very similar way that the `@web` annotation works for Selenium features). Check [this](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/mobile.feature) feature for reference.
+The feature referenced in the runner class should include the `@mobile` annotation at the beginning (in a very similar way that the `@web` annotation works for Selenium features). Check [this](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/mobile.feature) feature for reference.
 
 Since Appium is a NodeJS package, you will need to first install NodeJS on your system and then follow the instructions on the Appium web page. To verify that Appium is correctly installed on your system just execute the command:
 
@@ -52,7 +52,7 @@ There are to ways of running mobile features:
 
 ### Starting the grid/hub
 
-You will first have to start a Selenium Grid/Hub. This process is exactly the same as the one described [here](https://github.com/PrivaliaTech/gingerspec/wiki/Running-Selenium-tests#running-the-hub-and-nodes-locally). Once it is up and running, you should be able to access the grid console in [http://localhost:4444/grid/console](http://localhost:4444/grid/console)
+You will first have to start a Selenium Grid/Hub. This process is exactly the same as the one described [here](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests#running-the-hub-and-nodes-locally). Once it is up and running, you should be able to access the grid console in [http://localhost:4444/grid/console](http://localhost:4444/grid/console)
 
 ### Starting the nodes
 

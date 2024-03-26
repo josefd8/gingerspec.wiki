@@ -1,5 +1,5 @@
 
-By default, Gingerspec uses a custom formatter for printing the currently running tests to the console. This is a custom implementation of the cucumber PrettyFormatter called [TestNGPrettyFormatter](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/cucumber/reporter/TestNGPrettyFormatter.html) that allows more flexibility with colors and other formatting options. Error messages generated from other classes are printed using the standard log4j. 
+By default, Gingerspec uses a custom formatter for printing the currently running tests to the console. This is a custom implementation of the cucumber PrettyFormatter called [TestNGPrettyFormatter](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/cucumber/reporter/TestNGPrettyFormatter.html) that allows more flexibility with colors and other formatting options. Error messages generated from other classes are printed using the standard log4j. 
 
 The main objective when creating the TestNGPrettyFormatter was to make test CLI output as similar as possible to the original Feature file representation. It allows the developer to more easily follow through the test's execution, and at the same time, it is easier to read and to detect what went wrong and where.
 

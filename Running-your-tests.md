@@ -22,7 +22,7 @@ Rather than trying to invoke the integration-test phase directly, as otherwise t
 
 
 
-When you execute "mvn verify", you will be executing ALL integration tests. If you remember in the [Structure of a Gingerspec-based project](https://github.com/veepee-oss/gingerspec/wiki/Structure-of-a-Gingerspec-based-project), section "B", the runner classes that contain the suffix "IT" at the end are considered integration tests classes, so, Gingerspec will execute all the features listed in those classes.
+When you execute "mvn verify", you will be executing ALL integration tests. If you remember in the [Structure of a Gingerspec-based project](https://github.com/josefd8/gingerspec/wiki/Structure-of-a-Gingerspec-based-project), section "B", the runner classes that contain the suffix "IT" at the end are considered integration tests classes, so, Gingerspec will execute all the features listed in those classes.
 
 
 If you would like to execute just one particular runner class, you can do so by indicating the name of the class like this:
@@ -67,4 +67,4 @@ mvn verify -Dcucumber.execution.dry-run=true
 
 See more info in the cucumber official documentation [here](https://cucumber.io/docs/cucumber/api/)
 
-> You can also pass maven variables when running your tests. You can use these variables in your [gherkin scenarios](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-variables#injecting-system-variables) or use them to configure intenal aspects of GingerSpec behaviour, like [changing the default browser to be used during your selenium tests](https://github.com/veepee-oss/gingerspec/wiki/Running-Selenium-tests#configuring-the-driver) or setting up a [selenium grid](https://github.com/veepee-oss/gingerspec/wiki/Running-Selenium-tests#using-a-selenium-gridselenium-standalone-nodes)
+> You can also pass maven variables when running your tests. You can use these variables in your [gherkin scenarios](https://github.com/josefd8/gingerspec/wiki/Gherkin-variables#injecting-system-variables) or use them to configure intenal aspects of GingerSpec behaviour, like [changing the default browser to be used during your selenium tests](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests#configuring-the-driver) or setting up a [selenium grid](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests#using-a-selenium-gridselenium-standalone-nodes)

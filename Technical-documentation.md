@@ -11,7 +11,7 @@
 
 # Key concepts
 
-Before we continue, it is important to remember, that GingerSpec is a library, that is, it is shipped like any other java library: as a jar file that you can include in the dependencies of your project. GingerSpec is managed by [Github actions](https://github.com/features/actions), which is responsible for publishing new releases to the maven central repository. So for working with GingerSpec, all you have to do is include the GingerSpec dependency in your Java maven pom.xml file (check the latest version of the library directly on the Github page [here](https://github.com/veepee-oss/gingerspec) or in the maven repository [here](https://mvnrepository.com/artifact/com.github.privaliatech/gingerspec)).
+Before we continue, it is important to remember, that GingerSpec is a library, that is, it is shipped like any other java library: as a jar file that you can include in the dependencies of your project. GingerSpec is managed by [Github actions](https://github.com/features/actions), which is responsible for publishing new releases to the maven central repository. So for working with GingerSpec, all you have to do is include the GingerSpec dependency in your Java maven pom.xml file (check the latest version of the library directly on the Github page [here](https://github.com/josefd8/gingerspec) or in the maven repository [here](https://mvnrepository.com/artifact/com.github.josefd8/gingerspec)).
 
 
 # Requirements
@@ -21,7 +21,7 @@ In order to start working with GingerSpec and create new projects, you will need
 * Java 8+ (GingerSpec has been tested to work with Java8, 11 and 12)
 * Maven 3+
 
-(Check out the [Getting Started](https://github.com/veepee-oss/gingerspec/wiki/Getting-started) section for detailed instruction on how to create a GingerSpec-based automation project)
+(Check out the [Getting Started](https://github.com/josefd8/gingerspec/wiki/Getting-started) section for detailed instruction on how to create a GingerSpec-based automation project)
 
 
 # Compiling the library
@@ -65,7 +65,7 @@ You can also use the option --network host when testing the library using the in
 
 # Tests execution  
   
-Head over to [Running your tests section](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests) for up to date information on how to run your tests. Also, take a look at all the different possibilities and configurations GingerSpec provides for running Selenium features [here](https://github.com/veepee-oss/gingerspec/wiki/Running-Selenium-tests)
+Head over to [Running your tests section](https://github.com/josefd8/gingerspec/wiki/Running-your-tests) for up to date information on how to run your tests. Also, take a look at all the different possibilities and configurations GingerSpec provides for running Selenium features [here](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests)
 
 # Other useful command-line options when running tests
 

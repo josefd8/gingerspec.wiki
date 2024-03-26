@@ -41,12 +41,12 @@ This is by far the easiest way and probably the best for local development. If y
 
 ## Running the tests
 
-You can then, proceed to run your tests in any of the ways described in the [running your tests](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests) section. For example, assuming you want to run your runner class CucumberSeleniumIT you would do:
+You can then, proceed to run your tests in any of the ways described in the [running your tests](https://github.com/josefd8/gingerspec/wiki/Running-your-tests) section. For example, assuming you want to run your runner class CucumberSeleniumIT you would do:
 
 ```bash
 mvn verify -Dit.test=com.privalia.myproject.mypackage.CucumberSeleniumIT
 ```
-> If you don't know what a runner class is, better read [Structure of a Gingerspec based project](https://github.com/veepee-oss/gingerspec/wiki/Structure-of-a-Gingerspec-based-project) first
+> If you don't know what a runner class is, better read [Structure of a Gingerspec based project](https://github.com/josefd8/gingerspec/wiki/Structure-of-a-Gingerspec-based-project) first
 
 If no browser is specified, gingerspec will try to run the tests in chrome by default (this means you should have chrome installed in your system). You can also use the variable -Dbrowser=firefox to use firefox, for example:
 
@@ -347,7 +347,7 @@ You can also run your selenium tests in the browser of a mobile device (like Chr
 
 ## Using a Selenium Grid
 
-For this, you will be connecting your emulated devices to a selenium grid (like if the mobile devices were just another type of node). The process is basically the same as the described [here](https://github.com/PrivaliaTech/gingerspec/wiki/Testing-mobile-applications#using-a-selenium-grid), but when creating the node configuration file, you won't have to provide an "app" capability, but a "browserName" capability instead.
+For this, you will be connecting your emulated devices to a selenium grid (like if the mobile devices were just another type of node). The process is basically the same as the described [here](https://github.com/josefd8/gingerspec/wiki/Testing-mobile-applications#using-a-selenium-grid), but when creating the node configuration file, you won't have to provide an "app" capability, but a "browserName" capability instead.
 
 **For Android**
 
@@ -424,7 +424,7 @@ You should see your devices listed as a node in the grid console :)
 
 ## Running your feature
 
-Run the tests in exactly the same way as described earlier [here](https://github.com/PrivaliaTech/gingerspec/wiki/Running-Selenium-tests#running-your-selenium-tests)
+Run the tests in exactly the same way as described earlier [here](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests#running-your-selenium-tests)
 
 
 # Optional command line arguments when starting the browser

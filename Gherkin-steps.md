@@ -1,6 +1,6 @@
 GingerSpec contains tons of predefined Gherkin steps ready to use in your own features. The steps cover a wide range of functionality, from steps for testing Rest endpoints, perform front-end testing using selenium, and even for testing Kafka services!
 
-Gingerspec steps are designed to allow the user to jump directly into the test implementation by using Gherkin language and without having to type any java code or worrying about any set-up. In order for the steps to be usable in a wide range of situations, they have to be very low level. The only downside to this is that it could result in very long and imperative-style scenarios. Fortunately, you can also have the flexibility to [create your own steps](https://github.com/veepee-oss/gingerspec/wiki/Creating-your-own-steps), so you can get more declarative-style scenarios, better suited to be read by business and stakeholders
+Gingerspec steps are designed to allow the user to jump directly into the test implementation by using Gherkin language and without having to type any java code or worrying about any set-up. In order for the steps to be usable in a wide range of situations, they have to be very low level. The only downside to this is that it could result in very long and imperative-style scenarios. Fortunately, you can also have the flexibility to [create your own steps](https://github.com/josefd8/gingerspec/wiki/Creating-your-own-steps), so you can get more declarative-style scenarios, better suited to be read by business and stakeholders
 
 GingerSpec steps cover the following range of technologies
 
@@ -14,13 +14,13 @@ GingerSpec steps cover the following range of technologies
 - [Mobile steps](#mobile-steps)
 - [Rest steps](#rest-steps)
 
-Also, check the automatically generated documentation for GIngerSpec [here](https://veepee-oss.github.io/gingerspec/index.html)
+Also, check the automatically generated documentation for GIngerSpec [here](https://josefd8.github.io/gingerspec/index.html)
 
 # Selenium steps
 
-Steps for testing web applications (browser automation). Notice that the Feature contains the tag *@web* at the beginning. This tag is **required** when using the Selenium steps of GingerSpec. I recommend you to take a look at the documentation of the @web tag [here](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#web-tag). Tests will use the Chrome browser by default.
+Steps for testing web applications (browser automation). Notice that the Feature contains the tag *@web* at the beginning. This tag is **required** when using the Selenium steps of GingerSpec. I recommend you to take a look at the documentation of the @web tag [here](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#web-tag). Tests will use the Chrome browser by default.
 
-Also, take a look at the documentation for [running selenium features](https://github.com/veepee-oss/gingerspec/wiki/Running-Selenium-tests). There you will find more examples and advance use cases, like how to run your tests in different browsers (Firefox, Safari, Opera, etc) or using a Selenium Grid.
+Also, take a look at the documentation for [running selenium features](https://github.com/josefd8/gingerspec/wiki/Running-Selenium-tests). There you will find more examples and advance use cases, like how to run your tests in different browsers (Firefox, Safari, Opera, etc) or using a Selenium Grid.
 
 ```gherkin
 @web
@@ -37,9 +37,9 @@ Feature: Testing basic functionality of a web page
 ```
 
 Check also these examples:
-* [Example](https://veepee-oss.github.io/gingerspec/steps-for-testing-web-pages.html)
+* [Example](https://josefd8.github.io/gingerspec/steps-for-testing-web-pages.html)
 
-For a complete list of steps definitions related to Selenium, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/SeleniumGSpec.html)
+For a complete list of steps definitions related to Selenium, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/SeleniumGSpec.html)
 
 # Soap services steps
 
@@ -67,9 +67,9 @@ Feature: communicating with a remote webservice
 ```
 
 Check also these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/soapServiceSteps.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/soapServiceSteps.feature)
 
-For a complete list of steps definitions related to SOAP services, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/SoapServiceGSpec.html)
+For a complete list of steps definitions related to SOAP services, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/SoapServiceGSpec.html)
 
 # SQL database steps
 
@@ -100,9 +100,9 @@ Feature: SQL Database Steps
 ```
 
 Check also these examples:
-* [Example](https://veepee-oss.github.io/gingerspec/steps-for-testing-relational-databases.html)
+* [Example](https://josefd8.github.io/gingerspec/steps-for-testing-relational-databases.html)
 
-For a complete list of steps definitions related to SQL, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/SqlDatabaseGSpec.html)
+For a complete list of steps definitions related to SQL, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/SqlDatabaseGSpec.html)
 
 # SSH and bash steps
 
@@ -127,11 +127,11 @@ Feature: Example on how to execute commands in the system shell
 ```
 
 Check also these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/checkValue.feature)
-* [Example 2](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/executeCommand.feature)
-* [Example 3](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/replacementDataTable.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/checkValue.feature)
+* [Example 2](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/executeCommand.feature)
+* [Example 3](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/replacementDataTable.feature)
 
-For a complete list of steps definitions related to SSH and bash commands, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/SshGSpec.html)
+For a complete list of steps definitions related to SSH and bash commands, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/SshGSpec.html)
 
 # File parsing steps
 
@@ -151,9 +151,9 @@ Feature: Verify the resulting records from a file
 ```
 
 Check also these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/fileParserSteps.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/fileParserSteps.feature)
 
-For a complete list of steps definitions related to files manipulation, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/FileParserGSpec.html)
+For a complete list of steps definitions related to files manipulation, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/FileParserGSpec.html)
 
 # Big data steps (WIP)
 
@@ -185,9 +185,9 @@ Feature: Kafka steps test.
 ```
 
 Check also these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/kafkaSteps.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/kafkaSteps.feature)
 
-For a complete list of steps definitions related to Kafka, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/KafkaGSpec.html)
+For a complete list of steps definitions related to Kafka, please check the corresponding class in the javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/KafkaGSpec.html)
 
 # Mobile steps
 
@@ -209,9 +209,9 @@ Feature: Running tests in mobile devices
 ```
 
 Check also these examples:
-* [Example 1](https://github.com/PrivaliaTech/gingerspec/blob/master/src/test/resources/features/mobile.feature)
+* [Example 1](https://github.com/josefd8/gingerspec/blob/master/src/test/resources/features/mobile.feature)
 
-For a complete list of steps definitions related to Mobile, please check the corresponding class in the Javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/MobileGSpec.html)
+For a complete list of steps definitions related to Mobile, please check the corresponding class in the Javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/MobileGSpec.html)
 
 ***
 
@@ -223,7 +223,7 @@ For a complete list of steps definitions related to Mobile, please check the cor
 
 # Rest steps
 
-Steps definitions for testing REST services. These steps make use of [rest-assured](https://github.com/rest-assured/rest-assured) behind the scenes. Notice that the Feature contains the tag *@rest* at the beginning. This tag is **required** when using the Rest steps of GingerSpec. I recommend you to take a look at the documentation of the @rest tag [here](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#rest-tag)
+Steps definitions for testing REST services. These steps make use of [rest-assured](https://github.com/rest-assured/rest-assured) behind the scenes. Notice that the Feature contains the tag *@rest* at the beginning. This tag is **required** when using the Rest steps of GingerSpec. I recommend you to take a look at the documentation of the @rest tag [here](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#rest-tag)
 
 ```gherkin
 @rest
@@ -256,6 +256,6 @@ Feature: Testing a RestFull API
 ```
 
 Check also these examples:
-* [Example](https://veepee-oss.github.io/gingerspec/steps-for-testing-rEST-aPIs.html)
+* [Example](https://josefd8.github.io/gingerspec/steps-for-testing-rEST-aPIs.html)
 
-For a complete list of steps definitions related to testing REST services, please check the corresponding class in the Javadoc [here](https://javadoc.io/doc/com.github.privaliatech/gingerspec/latest/com/privalia/qa/specs/RestSpec.html)
+For a complete list of steps definitions related to testing REST services, please check the corresponding class in the Javadoc [here](https://javadoc.io/doc/com.github.josefd8/gingerspec/latest/com/privalia/qa/specs/RestSpec.html)

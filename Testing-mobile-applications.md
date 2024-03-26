@@ -1,7 +1,7 @@
 
 > The following tutorial was only tested o simulated devices (Simulated Android device in Android Studio or simulated iOS device using Xcode).
 
-> The functionality described in this tutorial requires GingerSpec 2.2.1-RC2+. If you are using an older version, check the [legacy documentation](https://github.com/veepee-oss/gingerspec/wiki/Testing-mobile-applications-(legacy))
+> The functionality described in this tutorial requires GingerSpec 2.2.1-RC2+. If you are using an older version, check the [legacy documentation](https://github.com/josefd8/gingerspec/wiki/Testing-mobile-applications-(legacy))
 
 - [Some considerations](#some-considerations)
 - [Running your feature](#running-your-feature)
@@ -13,9 +13,9 @@
 
 With Gingerspec, you have the possibility of testing native mobile applications in Android and iOS using [Appium](http://appium.io/). You can also test web applications in a mobile browser (i.e. Chrome for Android/Safari for iOS)
 
-Running Mobile tests is no different than running any other kind of test. You can [run then using the console](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests) or you can also [use your IDE to run your tests](https://github.com/veepee-oss/gingerspec/wiki/Setting-up-your-IDE) either as a cucumber java test or as a TestNG test.
+Running Mobile tests is no different than running any other kind of test. You can [run then using the console](https://github.com/josefd8/gingerspec/wiki/Running-your-tests) or you can also [use your IDE to run your tests](https://github.com/josefd8/gingerspec/wiki/Setting-up-your-IDE) either as a cucumber java test or as a TestNG test.
 
-If you add the [mobile annotation](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#mobile-tag) to your scenarios (or features), GingerSpec will automatically create an appropriate driver for running the different steps in the scenario. This driver will be automatically closed at the end of the scenario and it can be further configured using VM arguments.
+If you add the [mobile annotation](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#mobile-tag) to your scenarios (or features), GingerSpec will automatically create an appropriate driver for running the different steps in the scenario. This driver will be automatically closed at the end of the scenario and it can be further configured using VM arguments.
 
 ```gherkin
 @mobile
@@ -43,7 +43,7 @@ You can also create an iPhone emulator, but for starting an emulator you will ne
 
 ## Running your feature
 
-You can then, proceed to run your tests in any of the ways described in the [running your tests](https://github.com/veepee-oss/gingerspec/wiki/Running-your-tests) section. For example, you can choose to directly run all your scenarios with @mobile annotation like this
+You can then, proceed to run your tests in any of the ways described in the [running your tests](https://github.com/josefd8/gingerspec/wiki/Running-your-tests) section. For example, you can choose to directly run all your scenarios with @mobile annotation like this
 
 ```bash
 mvn verify -Dcucumber.filter.tags="@mobile" -Dapp=/path/to/your/app
@@ -51,7 +51,7 @@ mvn verify -Dcucumber.filter.tags="@mobile" -Dapp=/path/to/your/app
 
 The only required capability that you need to specify when running your mobile tests is the path of the application that you're gonna be testing. This could be an absolute path to an apk or ipa file or even a remote URL. GingerSpec will try its best to create a set of bare minimum capabilities for initializing the driver. 
 
-Working with mobile devices can be a bit tricky at times, and GingerSpec will try to fill the gaps and select the most sensible configuration for you to run your tests. So, unless you [configure the driver](https://github.com/veepee-oss/gingerspec/wiki/Testing-mobile-applications#configuring-the-driver) it will assume the following:
+Working with mobile devices can be a bit tricky at times, and GingerSpec will try to fill the gaps and select the most sensible configuration for you to run your tests. So, unless you [configure the driver](https://github.com/josefd8/gingerspec/wiki/Testing-mobile-applications#configuring-the-driver) it will assume the following:
 
 * An Appium server running at http://localhost:4723/wd/hub. This is the default URL when you're using Appium server to test locally. You can specify any other URL using `-DSELENIUM_GRID=<you-appium_url>`
 * GingerSpec will assume Android as the default platform and will initialize the driver using platformName=Android. You can configure this using VM arguments as explained in the following section.
@@ -92,7 +92,7 @@ mvn verify -Dcucumber.filter.tags="@mobile" -Dapp=/path/to/your/app -DplatformNa
 
 ## Using extra capabilities
 
-As explained before, when running features/scenarios that make use of the [@mobile](https://github.com/veepee-oss/gingerspec/wiki/Gherkin-tags#mobile-tag) annotation, GingerSpec will try its best to construct a set of capabilities. These capabilities are usually the minimum set necessary to initialize the driver (platformName, automationName, etc). You can further configure any of these basic capabilities using the corresponding VM arguments as mentioned before (-DautomationName, -DplatformName, -DplatformVersion, -DdeviceName, etc). This is usually, more than enough to get you started. 
+As explained before, when running features/scenarios that make use of the [@mobile](https://github.com/josefd8/gingerspec/wiki/Gherkin-tags#mobile-tag) annotation, GingerSpec will try its best to construct a set of capabilities. These capabilities are usually the minimum set necessary to initialize the driver (platformName, automationName, etc). You can further configure any of these basic capabilities using the corresponding VM arguments as mentioned before (-DautomationName, -DplatformName, -DplatformVersion, -DdeviceName, etc). This is usually, more than enough to get you started. 
 
 However, in a similar fashion to that of selenium tests, you can also set a file with all the capabilities that you want to use in a JSON file. GingerSpec will read that file and use all the capabilities listed to initialize the driver
 
